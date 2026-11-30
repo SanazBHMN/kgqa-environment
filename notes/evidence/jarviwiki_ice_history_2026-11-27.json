@@ -1,0 +1,2116 @@
+{
+  "query": {
+    "printrequests": [
+      {
+        "label": "",
+        "key": "",
+        "redi": "",
+        "typeid": "_wpg",
+        "mode": 2
+      },
+      {
+        "label": "ObsCode",
+        "key": "ObsCode",
+        "redi": "",
+        "typeid": "_txt",
+        "mode": 1,
+        "format": ""
+      },
+      {
+        "label": "Päivämäärä",
+        "key": "Päivämäärä",
+        "redi": "",
+        "typeid": "_dat",
+        "mode": 1,
+        "format": ""
+      },
+      {
+        "label": "SiteID",
+        "key": "SiteID",
+        "redi": "",
+        "typeid": "_txt",
+        "mode": 1,
+        "format": ""
+      },
+      {
+        "label": "DataJSON",
+        "key": "DataJSON",
+        "redi": "",
+        "typeid": "_txt",
+        "mode": 1,
+        "format": ""
+      },
+      {
+        "label": "Display en",
+        "key": "Display_en",
+        "redi": "",
+        "typeid": "_txt",
+        "mode": 1,
+        "format": ""
+      }
+    ],
+    "results": {
+      "Torankijärvi (74.031.1.023)/Haapanantien ranta# 5eb317419e977baaed5b2e09ce573e8a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1794560400",
+              "raw": "1/2026/11/13/9/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "Torankijärvi (74.031.1.023)/Haapanantien ranta# 5eb317419e977baaed5b2e09ce573e8a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_5eb317419e977baaed5b2e09ce573e8a",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2026# 4458908d89e705b988cc66e3894cbb96": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1776880260",
+              "raw": "1/2026/4/22/17/51/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2026# 4458908d89e705b988cc66e3894cbb96",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2026#_4458908d89e705b988cc66e3894cbb96",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2025# ea84bfd083e79d5f76733cd171efd848": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1762851600",
+              "raw": "1/2025/11/11/9/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2025# ea84bfd083e79d5f76733cd171efd848",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2025#_ea84bfd083e79d5f76733cd171efd848",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2025# b9fd82d108a0ba0667fef1cb4398b8b7": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1747476000",
+              "raw": "1/2025/5/17/10/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2025# b9fd82d108a0ba0667fef1cb4398b8b7",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2025#_b9fd82d108a0ba0667fef1cb4398b8b7",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2024# ae3024523f7de900e7db8ff8cb92ef9d": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1730538000",
+              "raw": "1/2024/11/2/9/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2024# ae3024523f7de900e7db8ff8cb92ef9d",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2024#_ae3024523f7de900e7db8ff8cb92ef9d",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2024# b27a29f75fd73a0c970135b56e6fc6e2": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1728216000",
+              "raw": "1/2024/10/6/12/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"1\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Freezing"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2024# b27a29f75fd73a0c970135b56e6fc6e2",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2024#_b27a29f75fd73a0c970135b56e6fc6e2",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2024# eb114ddfc33c3076be0199e104331f0c": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1716195600",
+              "raw": "1/2024/5/20/9/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2024# eb114ddfc33c3076be0199e104331f0c",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2024#_eb114ddfc33c3076be0199e104331f0c",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2023# 36d3e2e811817d4492c7162d46633fb7": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1697810400",
+              "raw": "1/2023/10/20/14/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2023# 36d3e2e811817d4492c7162d46633fb7",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2023#_36d3e2e811817d4492c7162d46633fb7",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2023# 28cccb15dc6c834092fa497231b0ad46": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1684396800",
+              "raw": "1/2023/5/18/8/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2023# 28cccb15dc6c834092fa497231b0ad46",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2023#_28cccb15dc6c834092fa497231b0ad46",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2022# 0dbb3189634f5bf5bb59ab1c0f94e299": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1652954400",
+              "raw": "1/2022/5/19/10/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2022# 0dbb3189634f5bf5bb59ab1c0f94e299",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2022#_0dbb3189634f5bf5bb59ab1c0f94e299",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2021# 186d96d8a1b57ad681862e4f9b4f34e1": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1621501523",
+              "raw": "1/2021/5/20/9/5/23/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2021# 186d96d8a1b57ad681862e4f9b4f34e1",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2021#_186d96d8a1b57ad681862e4f9b4f34e1",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2020# 08780ba80f6589744bdd103faadc06ba": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1590566400",
+              "raw": "1/2020/5/27/8/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2020# 08780ba80f6589744bdd103faadc06ba",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2020#_08780ba80f6589744bdd103faadc06ba",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2019# e54f98df6dc863003942de14a30d832a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1558339200",
+              "raw": "1/2019/5/20/8/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2019# e54f98df6dc863003942de14a30d832a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2019#_e54f98df6dc863003942de14a30d832a",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2018# 3e82721e4a7d34b98d5ecb2022151abc": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1542631980",
+              "raw": "1/2018/11/19/12/53/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2018# 3e82721e4a7d34b98d5ecb2022151abc",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2018#_3e82721e4a7d34b98d5ecb2022151abc",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2018# 2c654c6e0f5911959aadc0d8650bfcde": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1526299200",
+              "raw": "1/2018/5/14/12/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2018# 2c654c6e0f5911959aadc0d8650bfcde",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2018#_2c654c6e0f5911959aadc0d8650bfcde",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2017# e50997f91bf7873394cff4211f22e103": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1496707200",
+              "raw": "1/2017/6/6/0/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2017# e50997f91bf7873394cff4211f22e103",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2017#_e50997f91bf7873394cff4211f22e103",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2016# 8eb6a9f9b74796da39f6c9e3cf1e70d2": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1462665600",
+              "raw": "1/2016/5/8/0/0/0/0"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2016# 8eb6a9f9b74796da39f6c9e3cf1e70d2",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2016#_8eb6a9f9b74796da39f6c9e3cf1e70d2",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:169565/2015# dd12f42b6bbff9d656cbfd1dc07e01dc": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1431907200",
+              "raw": "1/2015/5/18"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:169565/2015# dd12f42b6bbff9d656cbfd1dc07e01dc",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:169565/2015#_dd12f42b6bbff9d656cbfd1dc07e01dc",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 77da692ae32a57bd9242e01b8e125a68": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1400457600",
+              "raw": "1/2014/5/19"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 77da692ae32a57bd9242e01b8e125a68",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_77da692ae32a57bd9242e01b8e125a68",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 51433fc6a3a9bbc8c6a92ab7d9593b59": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1368489600",
+              "raw": "1/2013/5/14"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 51433fc6a3a9bbc8c6a92ab7d9593b59",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_51433fc6a3a9bbc8c6a92ab7d9593b59",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 25af44d7169b4d8e1a1ab0f61e1b395d": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1337299200",
+              "raw": "1/2012/5/18"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 25af44d7169b4d8e1a1ab0f61e1b395d",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_25af44d7169b4d8e1a1ab0f61e1b395d",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 2b71a68b4dbdd5ced79ebc96859ac82d": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1322092800",
+              "raw": "1/2011/11/24"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"3\", \"val\": -999, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Solid ice cover"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 2b71a68b4dbdd5ced79ebc96859ac82d",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_2b71a68b4dbdd5ced79ebc96859ac82d",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 1860217e8dfbe9df7d9f5cf55619ae2f": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1321488000",
+              "raw": "1/2011/11/17"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"2\", \"val\": 1, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of ice cover period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 1860217e8dfbe9df7d9f5cf55619ae2f",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_1860217e8dfbe9df7d9f5cf55619ae2f",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 4eb8e746c49455ede32cbc6db58ada94": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1304985600",
+              "raw": "1/2011/5/10"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# 4eb8e746c49455ede32cbc6db58ada94",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_4eb8e746c49455ede32cbc6db58ada94",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# d102be7e3810dec1cc255589d5ffe520": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1273795200",
+              "raw": "1/2010/5/14"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta# d102be7e3810dec1cc255589d5ffe520",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta#_d102be7e3810dec1cc255589d5ffe520",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# bfbb98ecf6e620024d68ba44245c27d5": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1211932800",
+              "raw": "1/2008/5/28"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# bfbb98ecf6e620024d68ba44245c27d5",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2005-2009#_bfbb98ecf6e620024d68ba44245c27d5",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 1ef631b461086704d7e73e4ca62d6073": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1179792000",
+              "raw": "1/2007/5/22"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 1ef631b461086704d7e73e4ca62d6073",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2005-2009#_1ef631b461086704d7e73e4ca62d6073",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 79b9878652735a749e8e09fa0308d91a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1148342400",
+              "raw": "1/2006/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 79b9878652735a749e8e09fa0308d91a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2005-2009#_79b9878652735a749e8e09fa0308d91a",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 2c54aa46f15fdfb3aeb92aea60482826": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1116979200",
+              "raw": "1/2005/5/25"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2005-2009# 2c54aa46f15fdfb3aeb92aea60482826",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2005-2009#_2c54aa46f15fdfb3aeb92aea60482826",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# c7f511a1284753d9cc8e0ea06b7623ba": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1085011200",
+              "raw": "1/2004/5/20"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# c7f511a1284753d9cc8e0ea06b7623ba",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2000-2004#_c7f511a1284753d9cc8e0ea06b7623ba",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 104504865cccfdc7b1de42b6f3c4e39b": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1053216000",
+              "raw": "1/2003/5/18"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 104504865cccfdc7b1de42b6f3c4e39b",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2000-2004#_104504865cccfdc7b1de42b6f3c4e39b",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 35b7388bbe323e33225ef2df0664dc9d": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "1020902400",
+              "raw": "1/2002/5/9"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 35b7388bbe323e33225ef2df0664dc9d",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2000-2004#_35b7388bbe323e33225ef2df0664dc9d",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 843cbb45e863342d8950ef4e3e499e87": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "989366400",
+              "raw": "1/2001/5/9"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# 843cbb45e863342d8950ef4e3e499e87",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2000-2004#_843cbb45e863342d8950ef4e3e499e87",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# f52540191f6ee90743169b8abd0ef1e8": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "958262400",
+              "raw": "1/2000/5/14"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/2000-2004# f52540191f6ee90743169b8abd0ef1e8",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/2000-2004#_f52540191f6ee90743169b8abd0ef1e8",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 2edfa36565e72a1e255dda8cf129503b": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "927417600",
+              "raw": "1/1999/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 2edfa36565e72a1e255dda8cf129503b",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_2edfa36565e72a1e255dda8cf129503b",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 7439894c41afc71611498f7b48048240": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "895881600",
+              "raw": "1/1998/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 7439894c41afc71611498f7b48048240",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_7439894c41afc71611498f7b48048240",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 58ca4541ac23702b559ca59ccd01bc96": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "865468800",
+              "raw": "1/1997/6/5"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 58ca4541ac23702b559ca59ccd01bc96",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_58ca4541ac23702b559ca59ccd01bc96",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 703d29cd23cf017de77e9be11e9b39f1": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "833760000",
+              "raw": "1/1996/6/3"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 703d29cd23cf017de77e9be11e9b39f1",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_703d29cd23cf017de77e9be11e9b39f1",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 07b8e0cb3cbd2a1c6de3c58551142a9f": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "801446400",
+              "raw": "1/1995/5/26"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 07b8e0cb3cbd2a1c6de3c58551142a9f",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_07b8e0cb3cbd2a1c6de3c58551142a9f",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 9607c7722409cf9f5a129849732428b1": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "769392000",
+              "raw": "1/1994/5/20"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 9607c7722409cf9f5a129849732428b1",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_9607c7722409cf9f5a129849732428b1",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# da9c67450dc5030b58f8ad4871fda3fa": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "737769600",
+              "raw": "1/1993/5/19"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# da9c67450dc5030b58f8ad4871fda3fa",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_da9c67450dc5030b58f8ad4871fda3fa",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# d01640ebb75b0063113b6ff2a08615c0": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "706406400",
+              "raw": "1/1992/5/21"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# d01640ebb75b0063113b6ff2a08615c0",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_d01640ebb75b0063113b6ff2a08615c0",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 98b29b26cb847fd114a0393b9a94c8e2": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "675734400",
+              "raw": "1/1991/6/1"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 98b29b26cb847fd114a0393b9a94c8e2",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_98b29b26cb847fd114a0393b9a94c8e2",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 7bec4c707cd745b2aaa5763592e48ff8": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "641952000",
+              "raw": "1/1990/5/6"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 7bec4c707cd745b2aaa5763592e48ff8",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_7bec4c707cd745b2aaa5763592e48ff8",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# cfa679e42b1bf04a3d96ddb385e88859": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "611020800",
+              "raw": "1/1989/5/13"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# cfa679e42b1bf04a3d96ddb385e88859",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_cfa679e42b1bf04a3d96ddb385e88859",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 501fe23411d4268d1937304ce99a1d1a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "580348800",
+              "raw": "1/1988/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 501fe23411d4268d1937304ce99a1d1a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_501fe23411d4268d1937304ce99a1d1a",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 0af4765e2770aa1c00c29e994eb24a47": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "549590400",
+              "raw": "1/1987/6/2"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 0af4765e2770aa1c00c29e994eb24a47",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_0af4765e2770aa1c00c29e994eb24a47",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c83dd2712dca20fe71053b246d75011b": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "517104000",
+              "raw": "1/1986/5/22"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c83dd2712dca20fe71053b246d75011b",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_c83dd2712dca20fe71053b246d75011b",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 67a0354580f8d4e343e9e76bf1688640": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "486604800",
+              "raw": "1/1985/6/3"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 67a0354580f8d4e343e9e76bf1688640",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_67a0354580f8d4e343e9e76bf1688640",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c553381effc998ae09d48995592c6f32": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "453772800",
+              "raw": "1/1984/5/19"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c553381effc998ae09d48995592c6f32",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_c553381effc998ae09d48995592c6f32",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# f072cdb0c2335517711d3a63ab65c1d7": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "421632000",
+              "raw": "1/1983/5/13"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# f072cdb0c2335517711d3a63ab65c1d7",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_f072cdb0c2335517711d3a63ab65c1d7",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# a5a560313d5a4fd428f2399c02aea5b4": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "390960000",
+              "raw": "1/1982/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# a5a560313d5a4fd428f2399c02aea5b4",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_a5a560313d5a4fd428f2399c02aea5b4",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# fb75686522a2a3045a3b82c586b33109": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "359769600",
+              "raw": "1/1981/5/27"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# fb75686522a2a3045a3b82c586b33109",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_fb75686522a2a3045a3b82c586b33109",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6084bd3e18874da09da6cdb1a183b5ff": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "328147200",
+              "raw": "1/1980/5/26"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6084bd3e18874da09da6cdb1a183b5ff",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_6084bd3e18874da09da6cdb1a183b5ff",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 34f45dad0d8487533beaffdc91c0c8d8": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "296524800",
+              "raw": "1/1979/5/26"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 34f45dad0d8487533beaffdc91c0c8d8",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_34f45dad0d8487533beaffdc91c0c8d8",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 0ff174cb4bc5e9bcd4d0635b32c5ad63": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "264988800",
+              "raw": "1/1978/5/26"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 0ff174cb4bc5e9bcd4d0635b32c5ad63",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_0ff174cb4bc5e9bcd4d0635b32c5ad63",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 301b76d6c5e48ade17e867b1bb168d46": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "233280000",
+              "raw": "1/1977/5/24"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 301b76d6c5e48ade17e867b1bb168d46",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_301b76d6c5e48ade17e867b1bb168d46",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 550fb518c943501e72f70d636b3b0cbd": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "201657600",
+              "raw": "1/1976/5/23"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 550fb518c943501e72f70d636b3b0cbd",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_550fb518c943501e72f70d636b3b0cbd",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# cf1316867b40931b0826d3280778bf35": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "169430400",
+              "raw": "1/1975/5/16"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# cf1316867b40931b0826d3280778bf35",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_cf1316867b40931b0826d3280778bf35",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 514fe87a6791b28f63298e5b720898c9": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "139190400",
+              "raw": "1/1974/5/31"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 514fe87a6791b28f63298e5b720898c9",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_514fe87a6791b28f63298e5b720898c9",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 96bead6104e44a2eb3b054e741d37d76": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "107308800",
+              "raw": "1/1973/5/27"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 96bead6104e44a2eb3b054e741d37d76",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_96bead6104e44a2eb3b054e741d37d76",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 1872d27afb5a5a55880bd19f1cfa3fac": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "76464000",
+              "raw": "1/1972/6/4"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 1872d27afb5a5a55880bd19f1cfa3fac",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_1872d27afb5a5a55880bd19f1cfa3fac",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 1c8ab3039f0046be789f96e2f4d5e9f7": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "44928000",
+              "raw": "1/1971/6/5"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 1c8ab3039f0046be789f96e2f4d5e9f7",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_1c8ab3039f0046be789f96e2f4d5e9f7",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# a1b9a8487f1cdf68c773a4e6b001d418": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "12873600",
+              "raw": "1/1970/5/30"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# a1b9a8487f1cdf68c773a4e6b001d418",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_a1b9a8487f1cdf68c773a4e6b001d418",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 514a28203f1fd531888559c8d2f3f569": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-18403200",
+              "raw": "1/1969/6/2"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 514a28203f1fd531888559c8d2f3f569",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_514a28203f1fd531888559c8d2f3f569",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6bb8ba69fc8d875387b4214b1ac4bbef": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-49766400",
+              "raw": "1/1968/6/4"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6bb8ba69fc8d875387b4214b1ac4bbef",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_6bb8ba69fc8d875387b4214b1ac4bbef",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# bb992129797750c0a1364c84ea011226": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-82252800",
+              "raw": "1/1967/5/25"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# bb992129797750c0a1364c84ea011226",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_bb992129797750c0a1364c84ea011226",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 060e4a93d0e2025653fa539bed084093": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-113702400",
+              "raw": "1/1966/5/26"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 060e4a93d0e2025653fa539bed084093",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_060e4a93d0e2025653fa539bed084093",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# ce8b06f4aeadc194a7f68d0b7a76d2d5": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-145756800",
+              "raw": "1/1965/5/20"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# ce8b06f4aeadc194a7f68d0b7a76d2d5",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_ce8b06f4aeadc194a7f68d0b7a76d2d5",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c570250b6e4ec852647a95efe736310a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-176688000",
+              "raw": "1/1964/5/27"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# c570250b6e4ec852647a95efe736310a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_c570250b6e4ec852647a95efe736310a",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 5a9dcc42181dcf317fa69c3e87021f79": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-206582400",
+              "raw": "1/1963/6/16"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 5a9dcc42181dcf317fa69c3e87021f79",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_5a9dcc42181dcf317fa69c3e87021f79",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# aa6d716089ce43e5e74344a8d64d514c": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-240537600",
+              "raw": "1/1962/5/19"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# aa6d716089ce43e5e74344a8d64d514c",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_aa6d716089ce43e5e74344a8d64d514c",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 2c1a5ec471c6826221cdb4dc76db4546": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-270950400",
+              "raw": "1/1961/6/1"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 2c1a5ec471c6826221cdb4dc76db4546",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_2c1a5ec471c6826221cdb4dc76db4546",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6faaabfddcaf5e62d3d165ae3c8f497a": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-304214400",
+              "raw": "1/1960/5/12"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 6faaabfddcaf5e62d3d165ae3c8f497a",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_6faaabfddcaf5e62d3d165ae3c8f497a",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 85578d777a2f936430c70578e0956c5d": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-335577600",
+              "raw": "1/1959/5/15"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 85578d777a2f936430c70578e0956c5d",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_85578d777a2f936430c70578e0956c5d",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      },
+      "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 3ac12a1ec9b4213bab7887be835f1662": {
+        "printouts": {
+          "ObsCode": [
+            "ice"
+          ],
+          "Päivämäärä": [
+            {
+              "timestamp": "-365472000",
+              "raw": "1/1958/6/3"
+            }
+          ],
+          "SiteID": [
+            "169565"
+          ],
+          "DataJSON": [
+            "{ \"cat\": \"5\", \"val\": 0, \"unit\": \"cm\" }"
+          ],
+          "Display en": [
+            "Beginning of iceless period"
+          ]
+        },
+        "fulltext": "S Arkisto:Torankijärvi (74.031.1.023)/Haapanantien ranta/-1999# 3ac12a1ec9b4213bab7887be835f1662",
+        "fullurl": "https://www.jarviwiki.fi/wiki/S_Arkisto:Torankij%C3%A4rvi_(74.031.1.023)/Haapanantien_ranta/-1999#_3ac12a1ec9b4213bab7887be835f1662",
+        "namespace": 304,
+        "exists": "1",
+        "displaytitle": ""
+      }
+    },
+    "serializer": "SMW\\Serializers\\QueryResultSerializer",
+    "version": 2,
+    "meta": {
+      "hash": "6a0ad4edd85a952029903d8e01f36b8c",
+      "count": 76,
+      "offset": 0,
+      "source": "",
+      "time": "0.021071"
+    }
+  }
+}
