@@ -171,3 +171,20 @@ The architecture must follow the research contribution:
 - If the focus becomes evidence-grounded QA across structured sources, direct retrieval may serve a different role.
 
 A graph-versus-vector comparison is also not yet committed.
+
+# (2026-11-31) Antti's question 1: Can Wikidata access the Järvi-meriwiki ice situation?
+
+Page asked about: https://www.jarviwiki.fi/wiki/J%C3%A4%C3%A4tilanne
+
+## Verified
+
+- The Jäätilanne page is a map of recent observations (max 10 days old) with four categories: no ice, partly ice-covered, solid ice cover, ice thickness in cm
+- Wikidata has a property #Finnish Lake ID" (P3394), described as an ID for a lake in the Järviwiki database of Finnish lakes over 1 ha.
+- SPARQL count of items with P3394 (run on 2026-11-30): 18,225
+- SPARQL lookup of ID 74.031.1.023 returns one item: Q11898180 (Toranki)
+- The same ID appears in the Järvi-meriwiki page title "Torankijärvi (74.031.1.023)"
+- Q11898180 indetifiers: Finnish Lake ID, GeoNmaes ID, GNS Unique Feature ID, NLS Geographic Names Register Place ID, OpenStreetMap relation ID. No ice-related identifiers seen
+
+## Current answer
+
+Wikidata does not store ice observations. It can identify a lake that Järvi-meriwiki also knows, through the shared Lake ID (P3394). Ice data are reached through Järvi-meriwiki's own service. A fully automatic route from a Wikidata lake to its ice records is untested.
