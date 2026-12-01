@@ -142,3 +142,32 @@ Not established:
 - Whether the maintainer's observations are reliable.
 
 Evidence: notes/evidence/jarviwiki_ask_response_2026_11_27.json
+
+# 2026-12-01 - Findings around if Wikidata can access the ice situation
+
+The following queries ran (on [query-next.wikidata.org](https://query-next.wikidata.org/)) to answer the required check by Antti: It's interesting if you can find if wikidata can access the ice situation
+
+### Query 1
+
+```
+SELECT (COUNT(?lake) AS ?n) WHERE {
+  ?lake wdt:P3394 ?id .
+}
+```
+
+**Output:** 18225
+
+This means 18225 Wikidata items carry Finnish Lake ID (P3394). Almost every Finnish lake over 1 ha seems to be covered.
+
+### Query 2
+
+```
+SELECT ?lake ?lakeLabel WHERE {
+  ?lake wdt:P3394 "74.031.1.023" .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fi,en". }
+}
+```
+
+**Output:** wd:Q11898180 Toranki
+
+This means searching Wikidata for 74.031.1.023 returns exactly one item, Q11898189
