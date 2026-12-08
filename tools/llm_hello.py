@@ -1,7 +1,8 @@
 from openai import OpenAI
 
 BASE_URL = "http://localhost:1235/v1"
-MODEL = "google/gemma-4-e4b"
+# MODEL = "google/gemma-4-e4b"
+MODEL = "qwen/qwen3.6-27b"
 API_KEY = "not-needed"
 
 client = OpenAI(base_url=BASE_URL, api_key=API_KEY, timeout=600)
