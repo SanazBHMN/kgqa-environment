@@ -1,0 +1,78 @@
+Source: Järvi-meriwiki, Torankijärvi, Haapanantien ranta (SiteID 169565).
+Observations are user-maintained. No ice thickness values are recorded here.
+Records: 74, from 1958-06-03 to 2026-11-13.
+
+1958-06-03 | 1957-1958 | Iceless period began
+1959-05-15 | 1958-1959 | Iceless period began
+1960-05-12 | 1959-1960 | Iceless period began
+1961-06-01 | 1960-1961 | Iceless period began
+1962-05-19 | 1961-1962 | Iceless period began
+1963-06-16 | 1962-1963 | Iceless period began
+1964-05-27 | 1963-1964 | Iceless period began
+1965-05-20 | 1964-1965 | Iceless period began
+1966-05-26 | 1965-1966 | Iceless period began
+1967-05-25 | 1966-1967 | Iceless period began
+1968-06-04 | 1967-1968 | Iceless period began
+1969-06-02 | 1968-1969 | Iceless period began
+1970-05-30 | 1969-1970 | Iceless period began
+1971-06-05 | 1970-1971 | Iceless period began
+1972-06-04 | 1971-1972 | Iceless period began
+1973-05-27 | 1972-1973 | Iceless period began
+1974-05-31 | 1973-1974 | Iceless period began
+1975-05-16 | 1974-1975 | Iceless period began
+1976-05-23 | 1975-1976 | Iceless period began
+1977-05-24 | 1976-1977 | Iceless period began
+1978-05-26 | 1977-1978 | Iceless period began
+1979-05-26 | 1978-1979 | Iceless period began
+1980-05-26 | 1979-1980 | Iceless period began
+1981-05-27 | 1980-1981 | Iceless period began
+1982-05-23 | 1981-1982 | Iceless period began
+1983-05-13 | 1982-1983 | Iceless period began
+1984-05-19 | 1983-1984 | Iceless period began
+1985-06-03 | 1984-1985 | Iceless period began
+1986-05-22 | 1985-1986 | Iceless period began
+1987-06-02 | 1986-1987 | Iceless period began
+1988-05-23 | 1987-1988 | Iceless period began
+1989-05-13 | 1988-1989 | Iceless period began
+1990-05-06 | 1989-1990 | Iceless period began
+1991-06-01 | 1990-1991 | Iceless period began
+1992-05-21 | 1991-1992 | Iceless period began
+1993-05-19 | 1992-1993 | Iceless period began
+1994-05-20 | 1993-1994 | Iceless period began
+1995-05-26 | 1994-1995 | Iceless period began
+1996-06-03 | 1995-1996 | Iceless period began
+1997-06-05 | 1996-1997 | Iceless period began
+1998-05-23 | 1997-1998 | Iceless period began
+1999-05-23 | 1998-1999 | Iceless period began
+2000-05-14 | 1999-2000 | Iceless period began
+2001-05-09 | 2000-2001 | Iceless period began
+2002-05-09 | 2001-2002 | Iceless period began
+2003-05-18 | 2002-2003 | Iceless period began
+2004-05-20 | 2003-2004 | Iceless period began
+2005-05-25 | 2004-2005 | Iceless period began
+2006-05-23 | 2005-2006 | Iceless period began
+2007-05-22 | 2006-2007 | Iceless period began
+2008-05-28 | 2007-2008 | Iceless period began
+2010-05-14 | 2009-2010 | Iceless period began
+2011-05-10 | 2010-2011 | Iceless period began
+2011-11-17 | 2011-2012 | Permenant ice cover began
+2012-05-18 | 2011-2012 | Iceless period began
+2013-05-14 | 2012-2013 | Iceless period began
+2014-05-19 | 2013-2014 | Iceless period began
+2015-05-18 | 2014-2015 | Iceless period began
+2016-05-08 | 2015-2016 | Iceless period began
+2017-06-06 | 2016-2017 | Iceless period began
+2018-05-14 | 2017-2018 | Iceless period began
+2018-11-19 | 2018-2019 | Permenant ice cover began
+2019-05-20 | 2018-2019 | Iceless period began
+2020-05-27 | 2019-2020 | Iceless period began
+2021-05-20 | 2020-2021 | Iceless period began
+2022-05-19 | 2021-2022 | Iceless period began
+2023-05-18 | 2022-2023 | Iceless period began
+2023-10-20 | 2023-2024 | Permenant ice cover began
+2024-05-20 | 2023-2024 | Iceless period began
+2024-11-02 | 2024-2025 | Permenant ice cover began
+2025-05-17 | 2024-2025 | Iceless period began
+2025-11-11 | 2025-2026 | Permenant ice cover began
+2026-04-22 | 2025-2026 | Iceless period began
+2026-11-13 | 2026-2027 | Permenant ice cover began
